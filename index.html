@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Phon Livith</title>
+    <style>
+        @media only screen and (min-width: 768px) {
+            .col-1 {
+                width: 8.33%;
+            }
+            .col-2 {
+                width: 16.66%;
+            }
+            .col-3 {
+                width: 25%;
+            }
+            .col-4 {
+                width: 33.33%;
+            }
+            .col-5 {
+                width: 41.66%;
+            }
+            .col-6 {
+                width: 50%;
+            }
+            .col-7 {
+                width: 58.33%;
+            }
+            .col-8 {
+                width: 66.66%;
+            }
+            .col-9 {
+                width: 75%;
+            }
+            .col-10 {
+                width: 83.33%;
+            }
+            .col-11 {
+                width: 91.66%;
+            }
+            .col-12 {
+                width: 100%;
+            }
+        }
+        .row::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+        
+        [class*="col-"] {
+            float: left;
+            padding: 15px;
+        }
+        .left{
+            color: white;
+        }
+        .right img{
+            max-width: 50%;
+            border-radius: 10px;
+        }
+        .box{
+        
+        width: 90%;
+        margin: auto;
+        border: 1px solid blue;
+        border-radius: 15px;
+        }
+    </style>
+</head>
+<body style="background-color: rgb(4, 4, 50);">
+    <header class="bg-dark text-light p-3 text-center d-flex justify-content-between px-5 align-items-center" style="position: sticky; top: 0; z-index: 2; height: 60px;">
+        <h4>My Portfolio</h4>
+        <ul class="nav pb-1">
+            <li><a class="nav-link text-secondary" href="#home">Shop</a></li>
+            <li><a class="nav-link text-secondary" href="#about">About</a></li>
+            <li><a class="nav-link text-secondary" href="#projects">Projects</a></li>
+            <li><a class="nav-link text-secondary" href="#contact">Contact</a></li>
+        </ul>
+    </header>
+    <section id="home" class="m-5 py-5">
+        <div class="row">
+            <div class="col-6 left">
+                <br><br>
+                <h1>Hello I'm Livith</h1>
+                <p>I am a web developer who creates modern websites using HTML, CSS, Bootstrap and JavaScript.</p>
+                <button class="btn btn-primary">View Projects</button>
+            </div>
+            <div class="col-6 right text-center">
+                <img src="image/photo_2026-06-08_19-26-43.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <section id="about" class="text-center text-light m-5">
+        <h2>About Me</h2>
+    </section>
+    <div class="box text-light p-3" style="background-color: rgb(14, 14, 73);">
+        <h3>Full Name: Phon Livith</h3>
+        <h3>Gender: Male</h3>
+        <h3>DoB: 19 February 2008</h3>
+        <h3>Nation: Khmer</h3>
+        <p>I am a passionate web developer with experience in creating respnsive websites and user-friendly interface.</p>
+    </div>
+    <section class="text-center text-light m-5">
+        <h2>My Skills</h2>
+    </section>
+    <div class="row text-center m-5">
+        <div class="col-3">
+            <div class="card bg-dark text-light">
+                <div class="card-header" style="background-color: rgb(14, 14, 73);">HTML</div>
+                <div class="card-body" style="background-color: rgb(4, 4, 50);">
+                    <img src="image/the-html5-logo-with-the-number-5-in-the-center-free-png.webp" class="w-100">
+                </div>
+            </div>
+        </div>
+        <div class="col-3">
+            <div class="card bg-dark text-light">
+                <div class="card-header" style="background-color: rgb(14, 14, 73);">CSS</div>
+                <div class="card-body" style="background-color: rgb(4, 4, 50);">
+                    <img src="image/css.png" class="w-100">
+                </div>
+            </div>
+        </div>
+        <div class="col-3">
+            <div class="card bg-dark text-light">
+                <div class="card-header" style="background-color: rgb(14, 14, 73);">Bootstrap</div>
+                <div class="card-body" style="background-color: rgb(4, 4, 50);">
+                    <img src="image/bs.png" class="w-100">
+                </div>
+            </div>
+        </div>
+        <div class="col-3">
+            <div class="card bg-dark text-light">
+                <div class="card-header" style="background-color: rgb(14, 14, 73);">JavaScript</div>
+                <div class="card-body" style="background-color: rgb(4, 4, 50);">
+                    <img src="image/js.png" class="w-100">
+                </div>
+            </div>
+        </div>
+    </div>
+    <section id="projects" class="text-center text-light">
+        <h2>My Projects</h2>
+    </section>
+    <div class="row m-5 text-light">
+    <div class="col-4">
+        <div class="p-3" style="background-color: rgb(14, 14, 73); border-radius: 10px;">
+            <img class="w-100" src="image/d5.jpg" alt="">
+            <div class="mt-4">
+                <h6>Project 1</h6>
+                <p>Chicken website.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-4">
+        <div class="p-3" style="background-color: rgb(14, 14, 73); border-radius: 10px;">
+            <img class="w-100" src="image/b9.jpg" alt="">
+            <div class="mt-4">
+                <h6>Project 1</h6>
+                <p>Pizza bussiness page.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-4">
+        <div class="p-3" style="background-color: rgb(14, 14, 73); border-radius: 10px;">
+            <img class="w-100" src="image/b10.jpg" alt="">
+            <div class="mt-4">
+                <h6>Project 1</h6>
+                <p>Pizza online shop Design.</p>
+            </div>
+        </div>
+    </div>
+</div>
+<section id="contact" class="text-center text-light">
+    <div class="box text-light p-3" style="background-color: rgb(14, 14, 73);">
+        <h2>Contact Me</h2>
+        <p>Email: phonlivith@gmail.com</p>
+        <button class="btn btn-primary">Send Message</button>
+    </div>
+</section>
+    
+</body>
+</html>
